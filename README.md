@@ -1,0 +1,3 @@
+This project is a modern, fully responsive landing page.
+The goal of this task was to design the first impression webpage for a startup or product using clean UI, modern styling, and responsive layouts.
+The webpage, titled HopTolt, represents a startup-style platform where ideas meet innovation. It features a responsive navigation bar with a search option, a visually engaging hero section with a clear headline and call-to-action button, and a user-friendly login panel. The design uses clean typography, a consistent color scheme, and modern UI elements to deliver a professional first impression. Built using HTML and CSS, the page is optimized for desktop, tablet, and mobile devices, demonstrating practical front-end development and responsive design skills.
